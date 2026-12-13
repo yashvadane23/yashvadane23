@@ -520,7 +520,4 @@ Currently pursuing the **CyberZSec Certified Ethical Hacker (CCEH)** certificati
     <a href="https://www.linkedin.com/in/yashvadane"><kbd>&nbsp;LINKEDIN&nbsp;</kbd></a> &nbsp;•&nbsp;
     <a href="mailto:yashvadane9373@gmail.com"><kbd>&nbsp;EMAIL&nbsp;</kbd></a>
   </p>
-  <a href="#top">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,35:7B2CBF,70:1A0E33,100:0A0514&height=120&section=footer&text=YASH%20VADANE%20%7C%20CYBERSECURITY%20%26%20DFIR&fontSize=16&fontColor=F0F4FF&fontFamily=Orbitron,%20Space%20Grotesk,%20Segoe%20UI,%20sans-serif&fontAlignY=72" width="100%" alt="Synthwave Core Footer Banner" />
-  </a>
 </div>
