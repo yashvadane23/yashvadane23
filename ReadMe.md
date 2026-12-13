@@ -436,12 +436,12 @@ Currently pursuing the **CyberZSec Certified Ethical Hacker (CCEH)** certificati
   <tr>
     <td align="center" width="54%">
       <a href="https://github.com/yashvadane23?tab=repositories">
-        <img src="https://github-readme-stats.vercel.app/api?username=yashvadane23&show_icons=true&include_all_commits=true&bg_color=45,0A0514,1A0E33&title_color=00E5FF&text_color=B8C2E0&icon_color=FF2E93&border_color=7B2CBF" width="100%" alt="GitHub Stats for yashvadane23" />
+        <img src="https://github-stats-extended.vercel.app/api?username=yashvadane23&show_icons=true&include_all_commits=true&bg_color=45,0A0514,1A0E33&title_color=00E5FF&text_color=B8C2E0&icon_color=FF2E93&border_color=7B2CBF" width="100%" alt="GitHub Stats for yashvadane23" />
       </a>
     </td>
     <td align="center" width="46%">
       <a href="https://github.com/yashvadane23?tab=repositories">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashvadane23&layout=compact&bg_color=45,0A0514,1A0E33&title_color=00E5FF&text_color=B8C2E0&border_color=7B2CBF" width="100%" alt="Top Languages for yashvadane23" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashvadane23&layout=compact&bg_color=45,0A0514,1A0E33&title_color=00E5FF&text_color=B8C2E0&border_color=7B2CBF" width="100%" alt="Top Languages for yashvadane23" />
       </a>
     </td>
   </tr>
